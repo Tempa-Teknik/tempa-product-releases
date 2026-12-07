@@ -10,6 +10,11 @@
         "softwareVersion": "v.1.1.5",
         "assetsFileLink": "https://github.com/Tempa-Teknik/tempa-product-releases/blob/440174b4ca8d80a066b4b95bebc2eec3ac2f158f/products/smartfeed/assets/assets_V1.1.5.bin",
         "firmwareFileLink": "https://github.com/Tempa-Teknik/tempa-product-releases/blob/440174b4ca8d80a066b4b95bebc2eec3ac2f158f/products/smartfeed/firmwares/firmware_V1.1.5.bin"
+      },
+    {
+        "softwareVersion": "v.1.1.6",
+        "assetsFileLink": "https://github.com/Tempa-Teknik/tempa-product-releases/blob/440174b4ca8d80a066b4b95bebc2eec3ac2f158f/products/smartfeed/assets/assets_V1.1.5.bin",
+        "firmwareFileLink": "https://github.com/Tempa-Teknik/tempa-product-releases/blob/440174b4ca8d80a066b4b95bebc2eec3ac2f158f/products/smartfeed/firmwares/firmware_V1.1.5.bin"
       }
     ],
     "GroupB": [
